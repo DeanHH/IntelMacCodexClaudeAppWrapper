@@ -1,6 +1,6 @@
 # Electron App Performance Wrapper for macOS
 
-A Python script that creates lightweight `.app` wrappers for Electron-based macOS applications (e.g. Codex, Claude), injecting Chromium flags to fix UI rendering issues and improve performance.
+A Python script that creates lightweight `.app` wrappers for Electron-based macOS(Intel) applications (e.g. Codex, Claude), injecting Chromium flags to fix UI rendering issues and improve performance.
 
 ## Problem
 
@@ -58,7 +58,7 @@ This creates `/Applications/<AppName> Pro.app`. Drag it to your Dock and use it 
 
 # macOS Electron 应用性能优化 Wrapper
 
-一个 Python 脚本，为 macOS 上的 Electron 应用（如 Codex、Claude）创建轻量 `.app` wrapper，注入 Chromium 启动参数以修复 UI 渲染问题并提升性能。
+一个 Python 脚本，为 macOS （intel芯片） 上的 Electron 应用（如 Codex、Claude）创建轻量 `.app` wrapper，注入 Chromium 启动参数以修复 UI 渲染问题并提升性能。
 
 ## 问题
 
